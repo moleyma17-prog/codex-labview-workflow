@@ -1,0 +1,6 @@
+artifacts/
+*.vi
+*.lvlib
+*.lvproj
+*.log
+.env*
